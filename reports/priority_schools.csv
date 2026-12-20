@@ -1,0 +1,26 @@
+nces_id,school,city,level,students,street_km,sidewalk_known_share,sidewalk_missing_km,crossings_missing,intersections,lat,lon
+062961004592,Ohlone Elementary,Palo Alto,Elementary,464,26.4891,0.1275,23.1130,4,35,37.4390,-122.1235
+063591006147,Argonaut Elementary,Saratoga,Elementary,367,25.4469,0.1477,21.6880,3,19,37.2770,-122.0250
+062961004597,Palo Verde Elementary,Palo Alto,Elementary,334,24.3149,0.1211,21.3704,3,39,37.4312,-122.1142
+062961010323,Frank S. Greene Jr. Middle,Palo Alto,Middle,732,29.2672,0.2705,21.3511,2,48,37.4386,-122.1348
+062450003676,Joseph Weller Elementary,Milpitas,Elementary,412,26.1092,0.1830,21.3309,27,47,37.4580,-121.9055
+061518001908,Luigi Aprea Elementary,Gilroy,Elementary,722,28.1928,0.2547,21.0116,30,48,37.0248,-121.6045
+062961004583,El Carmelo Elementary,Palo Alto,Elementary,282,24.3109,0.1637,20.3315,0,25,37.4256,-122.1304
+062450003672,Alexander Rose Elementary,Milpitas,Elementary,518,27.2075,0.2587,20.1691,14,29,37.4329,-121.8762
+062961004579,Addison Elementary,Palo Alto,Elementary,366,29.5984,0.3593,18.9625,1,55,37.4459,-122.1508
+062583003881,Nordstrom Elementary,Morgan Hill,Elementary,645,22.4366,0.1580,18.8918,15,20,37.1350,-121.6270
+062265002789,Santa Rita Elementary,Los Altos,Elementary,326,21.5279,0.1229,18.8826,5,34,37.3939,-122.1219
+062265002782,Almond Elementary,Los Altos,Elementary,354,23.8995,0.2110,18.8574,21,44,37.3838,-122.1014
+062961004585,Fairmeadow Elementary,Palo Alto,Elementary,425,23.1856,0.1881,18.8244,1,35,37.4225,-122.1173
+062961004598,Jane Lathrop Stanford Middle,Palo Alto,Middle,1002,23.2569,0.2103,18.3653,1,33,37.4208,-122.1179
+062450003669,Marshall Pomeroy Elementary,Milpitas,Elementary,597,24.2874,0.2468,18.2940,30,49,37.4536,-121.9027
+062265011202,Covington Elementary,Los Altos,Elementary,404,25.3008,0.2885,18.0027,3,34,37.3721,-122.1075
+062450003663,William Burnett Elementary,Milpitas,Elementary,456,22.3357,0.1979,17.9160,18,30,37.4423,-121.8813
+061518001909,El Roble Elementary,Gilroy,Elementary,551,23.3578,0.2637,17.1972,34,42,37.0073,-121.5852
+062583003882,Paradise Valley Engineering Academy,Morgan Hill,Elementary,442,17.9415,0.0573,16.9129,34,36,37.1069,-121.6476
+063591006149,Foothill Elementary,Saratoga,Elementary,278,20.3651,0.1730,16.8418,7,25,37.2659,-122.0346
+062265002790,Springer Elementary,Mountain View,Elementary,365,25.7646,0.3618,16.4435,8,23,37.3717,-122.0951
+062583003876,Jackson Academy of Music and Math (JAMM),Morgan Hill,Elementary,690,16.4365,0.0000,16.4365,12,12,37.1377,-121.6055
+062961004581,Herbert Hoover Elementary,Palo Alto,Elementary,389,22.7570,0.2793,16.4011,1,33,37.4190,-122.1142
+062961004594,Lucille M. Nixon Elementary,Stanford,Elementary,350,21.0296,0.2201,16.4001,3,17,37.4139,-122.1562
+063591006151,Saratoga Elementary,Saratoga,Elementary,297,20.2011,0.1924,16.3143,10,29,37.2560,-122.0333

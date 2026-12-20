@@ -1,0 +1,28 @@
+[project]
+name = "safe-routes-osm"
+version = "0.1.0"
+description = "Mapping sidewalks and crossings around Santa Clara County schools in OpenStreetMap."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "matplotlib>=3.8",
+  "plotly>=5.24",
+  "streamlit>=1.68",
+  "shapely>=2.0",
+  "osmium>=4.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

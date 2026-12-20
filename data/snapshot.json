@@ -1,0 +1,12 @@
+{
+  "osm_data_as_of": "2026-12-19T21:20:56Z",
+  "osm_source": "https://download.geofabrik.de/north-america/us/california/norcal-latest.osm.pbf",
+  "schools_source": "NCES EDGE / Common Core of Data, School Characteristics (current)",
+  "school_year": "2024-2025",
+  "schools": 372,
+  "streets_near_schools_km": 5031.5,
+  "streets_near_schools_known_share": 0.7727,
+  "todo_sidewalk_pieces": 8034,
+  "todo_sidewalk_km": 1143.6,
+  "todo_crossings": 1297
+}

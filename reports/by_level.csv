@@ -1,0 +1,4 @@
+level,schools,street_km,sidewalk_known_share,crossing_share,median_school_share
+Elementary,250,5789.6002,0.7978,0.8511,0.9281
+Middle,64,1497.4264,0.8204,0.8634,0.9337
+High,58,1218.0269,0.8269,0.8649,0.9331
