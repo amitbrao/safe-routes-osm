@@ -3,7 +3,7 @@
 **A volunteer OpenStreetMap project: finding and filling the gaps in sidewalk and crossing data
 around Santa Clara County's public schools.**
 
-**[▶ Open the interactive dashboard](https://santa-clara-safe-routes.streamlit.app/)** · built with Streamlit and Plotly
+**[▶ Open the interactive dashboard](https://safe-routes-osm.streamlit.app/)** · built with Streamlit and Plotly
 
 Navigation apps, wheelchair routing tools, Safe Routes to School planners and researchers all use
 **OpenStreetMap**, the free map of the world that anyone can edit. They can only route a child
@@ -63,7 +63,7 @@ In total, **1,144 km of street and 1,297 intersections** near schools are on the
 | Step | Where |
 |---|---|
 | 1. Create an OpenStreetMap account and do the iD editor walkthrough | [MAPPING_GUIDE.md](MAPPING_GUIDE.md#before-you-start) |
-| 2. Pick a school in the dashboard and click **To-do layer** to download its file | [Dashboard](https://santa-clara-safe-routes.streamlit.app/), tab **Map a school** |
+| 2. Pick a school in the dashboard and click **To-do layer** to download its file | [Dashboard](https://safe-routes-osm.streamlit.app/), tab **Map a school** |
 | 3. Click **Open editor**, load the file under **Map Data**, and map from imagery | [MAPPING_GUIDE.md](MAPPING_GUIDE.md#a-mapping-session-step-by-step) |
 | 4. Save each small batch with the hashtag **#SafeRoutesSCC** | the editor fills it in |
 | 5. Log the session (date, hours, changesets) | [VOLUNTEER_LOG.md](VOLUNTEER_LOG.md) |
@@ -109,7 +109,7 @@ More detail is in [WALKTHROUGH.md](WALKTHROUGH.md).
 ## The dashboard
 
 The Streamlit app (`app.py`) is live at
-**[santa-clara-safe-routes.streamlit.app](https://santa-clara-safe-routes.streamlit.app/)**. It has
+**[safe-routes-osm.streamlit.app](https://safe-routes-osm.streamlit.app/)**. It has
 five tabs:
 
 - **Map a school:** the walk zone with its to-do items, a link that opens the OpenStreetMap editor
